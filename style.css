@@ -29,7 +29,7 @@ nav a {
 
 .btn {
   background: #c8a97e;
-  color: white;
+  color: cream whitesmoke;
   padding: 10px 20px;
   border-radius: 20px;
   transition: 0.3s;
@@ -50,7 +50,7 @@ nav a {
 }
 
 .hero-content {
-  color: white;
+  color: whitesmoke;
   animation: fadeIn 2s ease-in-out;
 }
 
